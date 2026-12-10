@@ -14,11 +14,11 @@ window.ANORI_ACTIVIDADES = [
     lugar: 'Glaciar Universidad · Región de O\'Higgins',
     lat: -34.67, lon: -70.33,
     titulo: 'Campaña de monitoreo glaciológico en el Glaciar Universidad',
-    resumen: 'Jorge Berkhoff y Duilio Fonseca participaron como voluntarios de Anori en la campaña liderada por la Universidad de O\'Higgins.',
+    resumen: 'Jorge Berkhoff y Duilio Fonseca, voluntarios de Anori, participaron como colaboradores especialistas en la campaña liderada por la Universidad de O\'Higgins.',
     cuerpo: [
-      'El 27 y 28 de noviembre participamos en la campaña de monitoreo glaciológico del Glaciar Universidad, en la Región de O\'Higgins. La campaña fue liderada por la Universidad de O\'Higgins, con el Dr. Hans Fernández como jefe de proyecto y la colaboración del glaciólogo José Luis Rodríguez.',
-      'Por la fundación participaron Jorge Berkhoff, experto en glaciología, y Duilio Fonseca, presidente de Fundación Anori, quienes aportaron su experiencia profesional como voluntarios de Anori.',
-      'En terreno instalamos balizas con una perforadora de vapor para medir cuánto hielo se derrite, cavamos un pozo de nieve para estimar cuánta agua se acumuló en el invierno y medimos con GPS de alta precisión los cambios de la superficie y el movimiento del glaciar.',
+      'El 27 y 28 de noviembre se realizó la campaña de monitoreo glaciológico del Glaciar Universidad, en la Región de O\'Higgins. La campaña fue liderada por la Universidad de O\'Higgins, con el Dr. Hans Fernández como jefe de proyecto y la colaboración del glaciólogo José Luis Rodríguez.',
+      'En el equipo participaron como colaboradores especialistas Jorge Berkhoff, experto en glaciología y parte del proyecto de monitoreo, y Duilio Fonseca, glaciólogo invitado a la campaña. Ambos son, además, voluntarios de Fundación Anori.',
+      'En terreno, el equipo instaló balizas con una perforadora de vapor para medir cuánto hielo se derrite, cavó un pozo de nieve para estimar cuánta agua se acumuló en el invierno y midió con GPS de alta precisión los cambios de la superficie y el movimiento del glaciar.',
       'El Glaciar Universidad es uno de los más grandes de Chile central y alimenta al río Tinguiririca: en el verano seco de 2009-2010 su derretimiento llegó a representar casi un 20 % del caudal mensual del río (Bravo et al., 2017). Monitorearlo año a año permite entender cómo responde al cambio climático y qué significa para el agua de la región.',
       'La operación contó con el apoyo clave de la Dirección General de Aguas (DGA), en especial de Tomás Pérez y del piloto Joham Guzmán. ¡Gracias!'
     ],
